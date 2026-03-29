@@ -21,8 +21,8 @@ export const signup = async (req, res) => {
         res.cookie("token", token, {
             httpOnly: true,
             maxAge: 7 * 24 * 60 * 60 * 1000, //for 7 days
-            sameSite: "strict",
-            secure: false
+            sameSite: "None",
+            secure: True
         })
         return res.status(201).json(user)
     } catch (error) {
@@ -51,8 +51,8 @@ export const login = async (req, res) => {
         res.cookie("token", token, {
             httpOnly: true,
             maxAge: 7 * 24 * 60 * 60 * 1000, //for 7 days
-            sameSite: "strict",
-            secure: false
+           sameSite: "None",
+            secure: True
         })
         return res.status(200).json(user)
     } catch (error) {
